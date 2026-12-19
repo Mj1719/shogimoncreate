@@ -1,0 +1,140 @@
+SHOGIMON PROPRIETARY LICENSE AND CONTRIBUTOR POLICY
+
+Version 1.0 — December 2026
+
+Copyright © 2026 Jake Masterson. All rights reserved, except as expressly stated below.
+
+1. Scope
+
+This license applies to the original proprietary components of Shogimon and Shogimon Creator, collectively referred to as the Project, including their copyrightable:
+
+- Source code and software architecture.
+- Game content and original world designs.
+- Creature definitions, artwork and illustrations.
+- Creator tools and editing systems.
+- User interfaces and visual designs.
+- Documentation and supporting materials.
+
+Third-party software, public-domain materials and independently licensed assets remain subject to their respective legal terms.
+
+2. Ownership
+
+Shogimon and Shogimon Creator were established by Jake Masterson, the Project's founder and original developer.
+
+Ownership of the founder's existing intellectual property remains with the founder. Access to the Project, participation in its development or use of Shogimon Creator does not, by itself, confer ownership of the Project or its underlying intellectual property.
+
+Any transfer or sharing of ownership must be established through a separate written agreement.
+
+3. Permitted Use
+
+Authorized users and collaborators are granted a limited, non-exclusive, non-transferable and revocable license to:
+
+- Access and use Shogimon and Shogimon Creator.
+- Experiment with the Project's gameplay and creative systems.
+- Design creatures, maps, environments, encounters, adventures and other content.
+- Create and exchange project exports for authorized collaborative development.
+- Submit suggestions, improvements and original contributions to the Project.
+
+These permissions are granted for personal evaluation, creative experimentation and authorized collaboration, unless additional rights are expressly granted in writing.
+
+4. Restrictions
+
+Except where expressly permitted by applicable law, third-party license terms or written authorization from the Project owner, users may not:
+
+- Redistribute or commercially distribute the proprietary components of Shogimon or Shogimon Creator.
+- Publish or distribute unauthorized modified versions of the proprietary software.
+- Use the Project's proprietary code, assets or content to establish an independent or competing game or development platform.
+- Sell, sublicense or otherwise commercially exploit the Project's proprietary materials.
+- Remove copyright, attribution or ownership notices.
+- Represent themselves as the owner or original creator of the Project without authorization.
+
+Public availability of the Project's source code or browser-based software does not constitute a general open-source license.
+
+Nothing in this section restricts independently developed ideas, general game mechanics, public-domain materials or rights granted under applicable third-party licenses.
+
+5. Original Contributions
+
+The Project welcomes creative and technical contributions, including but not limited to:
+
+- World-building and geographical design.
+- Towns, dungeons and environments.
+- Creature design and balancing.
+- Artwork, music and sound design.
+- Characters, dialogue, narrative and lore.
+- Gameplay mechanics and technical improvements.
+- Testing and documentation.
+
+Contributors retain ownership of their independently created original contributions unless otherwise agreed in writing.
+
+Experimental content and privately exchanged project exports do not automatically become the property of the Project owner.
+
+Before original contributions are incorporated into an official commercial release, the contributor and Project owner must establish appropriate written permissions governing their use, modification, distribution and commercialization.
+
+Contributors must have the necessary rights to any materials they submit.
+
+6. Contributor Recognition and Compensation
+
+The Project is founded on the principle that meaningful creative and technical contributions deserve appropriate recognition and fair compensation.
+
+Individuals who undertake substantial development responsibilities may be invited to participate as recognized contributors, creative partners or development partners.
+
+Compensation arrangements may include:
+
+- Revenue sharing.
+- Royalties.
+- Profit sharing.
+- Deferred compensation.
+- Direct payment.
+- Other mutually agreed financial arrangements.
+
+The nature and extent of compensation should reflect the contributor's responsibilities, creative involvement and contributions to the Project.
+
+Before substantial production work is undertaken, the Project owner and contributor should establish a separate written agreement defining the applicable compensation, commercial rights, payment conditions and attribution.
+
+Once established, those contractual compensation rights shall be governed by that agreement, including in the event that the contributor's active involvement in the Project ends.
+
+This policy expresses the Project's commitment to fair collaboration but does not, by itself, establish a specific payment obligation, royalty percentage, ownership interest or employment relationship.
+
+7. Creative Partnerships
+
+The Project recognizes that software development, game design, world-building, narrative development and artistic direction are distinct and valuable creative disciplines.
+
+A contributor may assume significant creative responsibility for an official Shogimon adventure without automatically acquiring ownership of the underlying Shogimon software, Creator tools or platform.
+
+Financial participation, creative authority and ownership interests may be negotiated independently.
+
+Agreements concerning a particular adventure or commercial release do not automatically extend to future Shogimon titles, independent adventures or other uses of the underlying platform.
+
+8. Attribution
+
+Contributors whose original work is incorporated into an official release shall receive appropriate recognition, subject to mutually agreed attribution terms.
+
+The Project shall also respect applicable attribution requirements for third-party software, historical artwork, public-domain source materials and independently licensed assets.
+
+9. Third-Party Components
+
+Shogimon may incorporate third-party software and materials, including Fairy-Stockfish and other independently licensed components.
+
+Such components remain governed by their respective licenses, including the GNU General Public License version 3 where applicable.
+
+Nothing in this license supersedes, restricts or removes rights granted under those licenses.
+
+Where applicable third-party license obligations extend to a combined or derivative work, those obligations shall be respected.
+
+10. Termination
+
+The Project owner may revoke permissions granted under this license for unauthorized use or material violation of its terms.
+
+Termination does not extinguish independently established ownership rights, accrued compensation obligations or contractual rights granted under a separate agreement.
+
+11. Disclaimer
+
+The Project is under active development and is provided on an as-is basis, without warranties, to the extent permitted by applicable law.
+
+Users are responsible for maintaining backups of their original content and exported projects.
+
+12. Additional Permissions
+
+Requests for commercial use, independent distribution, development partnerships or other permissions beyond the scope of this license should be directed to the Project owner.
+
+All rights not expressly granted are reserved.
